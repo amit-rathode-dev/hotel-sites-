@@ -1,0 +1,49 @@
+/* optional, only if you installed these */
+@import "primeicons/primeicons.css";
+@import "primeflex/primeflex.css";
+
+
+
+.page-title {
+  margin-bottom: 0.25rem;
+}
+
+.page-subtitle {
+  margin-bottom: 1.5rem;
+  max-width: 40rem;
+}
+
+.rooms-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+.room-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.room-desc {
+  margin: 0.75rem 0 0.5rem;
+}
+
+.amenities {
+  padding-left: 1.2rem;
+  margin: 0 0 1rem;
+  font-size: 0.9rem;
+}
+
+.room-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.price {
+  font-weight: 600;
+}

@@ -1,0 +1,64 @@
+.amenities {
+  padding: 3rem 1rem;
+  background: #f8e6de;
+  text-align: center;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;      /* ⭐ centers horizontally */
+  justify-content: center;  /* ⭐ centers vertically if space allows */
+
+  gap: 2.5rem; /* spacing between each amenity */
+}
+
+.title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 3rem;
+}
+
+/* ⭐ THIS IS WHAT WAS NOT WORKING EARLIER */
+.amenities-grid {
+  display: grid !important;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto !important;
+}
+
+.item {
+  padding: 1rem;
+}
+
+.icon-wrapper {
+  width: 80px;
+  height: 80px;
+  background: #c45525;
+  border-radius: 50%;
+  margin: 0 auto 1rem auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.icon {
+  font-size: 2rem;
+  color: #fff;
+}
+
+h3 {
+  margin: 0.5rem 0;
+}
+
+p {
+  color: #444;
+  max-width: 300px;
+  margin: 0.5rem auto 0;
+}
+
+@media(max-width: 900px) {
+  .amenities-grid {
+    grid-template-columns: 1fr;
+  }
+}

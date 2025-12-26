@@ -1,0 +1,24 @@
+
+<p-menubar>
+  <!-- LEFT SIDE (logo + tagline) -->
+  <ng-template pTemplate="start">
+    <div class="brand">
+      <span class="brand-name">TealTaste</span>
+      <span class="brand-tagline">Fresh. Fast. Delicious.</span>
+    </div>
+  </ng-template>
+
+  <!-- RIGHT SIDE (menu items) -->
+  <ng-template pTemplate="end">
+    <p-menubar [model]="menu" styleClass="right-menu"></p-menubar>
+  </ng-template>
+</p-menubar>
+
+
+
+<app-home id="home"></app-home>
+<app-breakfast id="breakfast"></app-breakfast>
+<app-ammenities id="amenities"></app-ammenities>
+<app-contact id="contact"></app-contact>
+<app-footer id="footer"></app-footer>
+

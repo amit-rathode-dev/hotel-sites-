@@ -1,0 +1,20 @@
+.location-section {
+  padding: 3rem 1rem;
+  text-align: center;
+
+  .map-wrapper {
+    max-width: 900px;
+    margin: 0 auto 1rem auto;
+    border-radius: 12px;
+    overflow: hidden;
+  }
+
+  .direction-btn {
+    background: #c45525;
+    border: none;
+    padding: 0.8rem 2rem;
+    border-radius: 8px;
+    color: #fff;
+    font-size: 1rem;
+  }
+}

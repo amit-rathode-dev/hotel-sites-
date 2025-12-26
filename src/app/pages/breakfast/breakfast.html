@@ -1,0 +1,45 @@
+<section class="category-switch">
+  <button 
+    pButton 
+    label="Breakfast" 
+    class="cat-btn" 
+    [ngClass]="{ active: selectedMenu() === 'breakfast' }"
+    (click)="selectedMenu.set('breakfast')">
+  </button>
+
+  <button 
+    pButton 
+    label="Lunch" 
+    class="cat-btn" 
+    [ngClass]="{ active: selectedMenu() === 'lunch' }"
+    (click)="selectedMenu.set('lunch')">
+  </button>
+</section>
+
+<h2 class="menu-title">
+  {{ selectedMenu() | titlecase }} Menu
+</h2>
+
+<p class="menu-subtitle">
+  Enjoy our selection of fresh, delicious {{ selectedMenu() }} items prepared with quality ingredients.
+</p>
+
+
+<div class="menu-grid">
+    @for(item of items; track item){
+  <div class="menu-card" >
+    <img [src]="item.image" />
+
+    <div class="info">
+      <div class="top">
+        <h4>{{ item.name }}</h4>
+        <!-- <span class="price">${{ item.price }}</span> -->
+      </div>
+
+      <p class="desc">{{ item.desc }}</p>
+
+      <!-- <button pButton label="Add to Order" class="order-btn"></button> -->
+    </div>
+  </div>
+}
+</div>

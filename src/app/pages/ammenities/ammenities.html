@@ -1,0 +1,19 @@
+<section class="amenities">
+  <h2 class="title">Dining Amenities</h2>
+
+  <div class="grid">
+    @for(a of amenities; track a){
+    <div class="item">
+      
+      <div class="icon-wrapper">
+        <span class="icon">{{ a.icon }}</span>
+      </div>
+
+      <div class="info">
+        <h3 >{{ a.title }}</h3>
+        <p >{{ a.desc }}</p>
+      </div>
+    </div>
+  }
+  </div>
+</section>

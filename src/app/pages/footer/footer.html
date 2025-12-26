@@ -1,0 +1,48 @@
+<footer class="footer">
+
+  <div class="footer-content">
+
+    <!-- Left Column -->
+    <div class="column">
+      <h3>The Lighthouse Hotel</h3>
+      <p>
+        Experience fine dining with our carefully curated breakfast and 
+        lunch menus in a warm, welcoming atmosphere.
+      </p>
+    </div>
+
+    <!-- Middle Column -->
+    <div class="column">
+      <h3>Quick Links</h3>
+      <ul>
+        @for(link of quickLinks; track link){
+        <li >{{ link }}</li>
+        }
+      </ul>
+    </div>
+
+    <!-- Right Column -->
+    <div class="column">
+      <h3>Contact Us</h3>
+@for(c of contacts; track c){
+      <div class="contact" >
+        <span class="icon">{{ c.icon }}</span>
+        <span>{{ c.text }}</span>
+      </div>
+    }
+
+    </div>
+
+  </div>
+
+  <hr />
+
+  <p class="copyright">
+    © 2025 The Lighthouse Hotel. All rights reserved.
+  </p>
+  
+  <p class="copyright">
+    © For Such website need please visit @amitrathode24@gmail.com  ...
+  </p>
+
+</footer>
